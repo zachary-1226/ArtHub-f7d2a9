@@ -1,0 +1,17 @@
+[project]
+name = "arthub-f7d2a9"
+version = "1.0.0"
+authors = [
+  { name = "Zachary" },
+]
+description = "一个专注艺术家交流与作品展示的社交平台。"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+  "Django==4.1.6",
+  "Pillow==9.4.0",
+  "django-filter~=22.1",
+]
+
+[tool.setuptools]
+packages = ["art_hub", "core"]
